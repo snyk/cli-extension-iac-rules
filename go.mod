@@ -1,8 +1,6 @@
 module github.com/snyk/cli-extension-iac-rules
 
-go 1.26.0
-
-toolchain go1.26.6
+go 1.26.9
 
 require (
 	github.com/erikgeiser/promptkit v0.8.0
